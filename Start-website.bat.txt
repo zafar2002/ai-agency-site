@@ -1,0 +1,13 @@
+@echo off
+title Starting Local AI Agency Website
+echo Launching local server on port 8000...
+echo.
+
+start "" python start_server.py
+
+timeout /t 2 >nul
+
+start "" [localhost](http://localhost:8000)
+
+echo Server is running. Close this window to stop.
+pause
